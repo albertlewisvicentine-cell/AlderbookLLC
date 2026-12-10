@@ -1,0 +1,6 @@
+{
+  "name": "Alderbrook MIS",
+  "description": "Administrative Information System for managing user access, IT assets, data backups, incidents, and operational governance controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
